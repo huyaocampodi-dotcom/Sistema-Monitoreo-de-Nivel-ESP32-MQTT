@@ -1,0 +1,32 @@
+# Credenciales
+.env
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.cnf
+password_file
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.bak
+
+# Datos y respaldos
+datos/
+respaldos/
+*.csv
+*.sql
+*.sql.gz
+
+# Configuración local
+.DS_Store
+
+# Archivos de entorno y secretos
+.env.*
+!.env.example
+*.secret
+*.credentials
+.my.cnf
