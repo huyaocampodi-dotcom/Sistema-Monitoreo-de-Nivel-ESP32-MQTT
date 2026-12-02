@@ -1,19 +1,19 @@
 # Sistema de Monitoreo de Nivel con ESP32
 
-Sistema de monitoreo de nivel mediante un sensor ultrasónico HC-SR04 conectado a un ESP32.
+Sistema de monitoreo de nivel mediante un Sensor Ultrasónico Impermeable Jsn-sr04t, Arduino conectado a un ESP32.
 
 Las mediciones se transmiten mediante MQTT a un servidor Ubuntu para su procesamiento, almacenamiento y visualización.
 
 ## Arquitectura
 
-ESP32 + HC-SR04 → Mosquitto (MQTT) → Python → MariaDB → Grafana
+ESP32 + Sensor Ultrasónico Impermeable Jsn-sr04t, Arduino → Mosquitto (MQTT) → Python → MariaDB → Grafana
 
 El sistema también contempla archivos CSV, respaldos SQL y almacenamiento remoto mediante rclone y Google Drive.
 
 ## Hardware
 
 - ESP32.
-- Sensor ultrasónico HC-SR04.
+- Sensor Ultrasónico Impermeable Jsn-sr04t, Arduino.
 
 ## Tecnologías
 
